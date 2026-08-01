@@ -1,5 +1,9 @@
 # netinfo
 
+* **Design:** @dsn76
+* **Implementation:** AI-assisted
+* **Reviewed & validated by:** @dsn76
+
 Консольная утилита для чтения распределённых метаданных домена из DNS TXT-записей в пространстве имён `_netinfo.<domain>` (спецификация 1.0).
 
 Работает похоже на `whois`, но источник данных — только DNS: владелец домена публикует описания сервисов сам, без централизованного реестра.
@@ -156,7 +160,6 @@ make test MOCK_PORT=15353
 netinfo/
 ├── README.md
 ├── SPEC.md              # спецификация DNS-записей
-├── netinfo_chatgpt.md   # обсуждение и ТЗ
 └── src/
     ├── netinfo.h
     ├── main.c
